@@ -1,0 +1,123 @@
+body {
+    font-family: 'Roboto', sans-serif;
+    margin: 0;
+    background-color: #f5f5f5;
+}
+
+/* HEADER */
+header {
+    background-color: #1a1a1a;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+header .title {
+    color: #00d1b2 !important;
+}
+header img {
+    width: 80px;
+    margin-top: 10px;
+}
+
+/*  NAVBAR PROFESIONAL */
+.navbar.is-dark {
+    background-color: #00b89c;
+}
+
+/* transición suave */
+.navbar-item {
+    transition: 0.3s;
+}
+
+/* HOVER (cuando pasas el mouse) */
+.navbar.is-dark .navbar-item:hover {
+    background-color: #070707 !important; /* verde moderno */
+    color: white !important;
+    border-radius: 6px;
+}
+
+/* ACTIVO (cuando haces clic) */
+.navbar-item.is-active {
+    background-color: #3a3a3a !important; /* gris neutro */
+    color: #ffcc00 !important; /* amarillo elegante */
+    border-radius: 6px;
+}
+
+/* SCROLL SUAVE */
+html {
+    scroll-behavior: smooth;
+}
+
+/* SECCIONES */
+section {
+    padding: 20px;
+}
+
+/* TARJETAS */
+.card {
+    background-color: #ffffff;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.card:hover {
+    background-color: #00d1b2;
+    color: white;
+    transform: scale(1.05);
+}
+/* MULTIMEDIA */
+.multimedia {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.multimedia video,
+.multimedia audio {
+    max-width: 400px;
+}
+
+/* FOOTER */
+footer {
+    background-color: #00b89c;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* FORMULARIO */
+#inicio input {
+    padding: 8px;
+    margin: 5px 5px 10px 0;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+#inicio input:focus {
+    border-color: #00d1b2;
+}
+
+/* BOTONES */
+button {
+    padding: 8px 15px;
+    background-color: #00d1b2;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #00b89c;
+}
+
+/* FECHA */
+#fecha-hora {
+    color: #00b89c;
+}
+
+/* CONTADOR */
+#contador {
+    font-weight: bold;
+    color: #ffcc00;
+}

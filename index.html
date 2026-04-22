@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>El Faro</title>
+
+    <!-- BULMA -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bulma@0.9.4/css/bulma.min.css">
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!--AVISO SUPERIOR -->
+<section class="notification is-primary has-text-centered">
+    🚨 Últimas noticias actualizadas en El Faro
+</section>
+
+<!-- HEADER -->
+<header class="has-text-centered p-4">
+    <h1 class="title">El Faro</h1>
+    <img src="logo.png" width="100">
+    <p id="fecha-hora"></p>
+</header>
+
+<!--MENÚ -->
+<nav class="navbar is-dark">
+  <div class="navbar-menu is-active">
+    <div class="navbar-start">
+      <a class="navbar-item" href="#inicio">Inicio</a>
+      <a class="navbar-item" href="#deporte">Deporte</a>
+      <a class="navbar-item" href="#negocios">Negocios</a>
+      <a class="navbar-item" href="#contacto">Contacto</a>
+    </div>
+  </div>
+</nav>
+
+<!--NOTICIA DESTACADA -->
+<section class="section">
+  <div class="container">
+    <h2 class="title">Noticia Destacada</h2>
+
+    <div class="card">
+      <div class="card-content">
+        <p class="title">Ciudad crece rápidamente</p>
+        <p>El crecimiento urbano ha aumentado en los últimos años...</p>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="section">
+  <div class="container">
+    <h2 class="title">Multimedia</h2>
+
+    <div class="columns">
+
+      <!-- 🎥 VIDEO -->
+      <div class="column">
+        <div class="box">
+          <h3 class="subtitle">Crecimiento urbano</h3>
+          <video controls width="100%">
+            <source src="video2.mp4" type="video/mp4">
+          </video>
+        </div>
+      </div>
+
+      <!--  AUDIO -->
+      <div class="column">
+        <div class="box">
+          <h3 class="subtitle">Audio - Cambio Climático</h3>
+          <audio controls style="width:100%;">
+            <source src="audio.mp4" type="audio/mp3">
+          </audio>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+<!--ARTÍCULOS SECUNDARIOS -->
+<!--ARTÍCULOS + CONTADOR -->
+<section class="section" id="inicio">
+  <div class="container">
+
+    <!-- CONTADOR -->
+    <p class="has-text-weight-bold">
+      Total de artículos: <span id="contador">0</span>
+    </p>
+
+    <h3 class="title is-5">Agregar nuevo artículo</h3>
+
+    <input class="input mb-2" type="text" id="titulo" placeholder="Título del artículo">
+    <textarea class="textarea mb-2" id="contenido" placeholder="Contenido del artículo"></textarea>
+
+    <button class="button is-primary mb-4" onclick="agregarArticulo()">Agregar</button>
+
+    <div class="columns is-multiline" id="lista-articulos"></div>
+
+    <!-- NOTICIAS -->
+    <h2 class="subtitle mt-5">Otras noticias</h2>
+
+    <div class="columns">
+
+      <div class="column">
+        <div class="card">
+          <div class="card-content">
+            <p class="title is-5">Tecnología en escuelas</p>
+            <p>Se implementan herramientas digitales en colegios...</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="column">
+        <div class="card">
+          <div class="card-content">
+            <p class="title is-5">Cambio climático</p>
+            <p>Expertos advierten sobre el impacto ambiental...</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="column">
+        <div class="card">
+          <div class="card-content">
+            <p class="title is-5">Nueva tecnología</p>
+            <p>Innovaciones están cambiando el mundo...</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+
+<!-- SECCIÓN DEPORTES -->
+<section class="section" id="deporte">
+  <div class="container">
+    <h2 class="title">Deportes</h2>
+
+    <div class="columns">
+
+      <div class="column">
+        <div class="card">
+          <div class="card-content">
+            <p class="title is-5">Equipo gana campeonato</p>
+            <p>Victoria histórica del equipo local...</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="column">
+        <div class="card">
+          <div class="card-content">
+            <p class="title is-5">Torneo internacional</p>
+            <p>Jugadores compiten a nivel global...</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!--NEGOCIOS -->
+<section class="section" id="negocios">
+  <div class="container">
+    <h2 class="title">Negocios</h2>
+
+    <div class="columns">
+
+      <div class="column">
+        <div class="card">
+          <div class="card-content">
+            <p class="title is-5">Startup chilena crece</p>
+            <p>Empresa tecnológica se expande rápidamente...</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="column">
+        <div class="card">
+          <div class="card-content">
+            <p class="title is-5">Innovación digital</p>
+            <p>Nuevas soluciones digitales en empresas...</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- CONTACTO -->
+<section class="section" id="contacto">
+  <div class="container">
+    <h2 class="title">Contacto</h2>
+
+    <input class="input mb-2" type="text" id="nombre" placeholder="Tu nombre">
+    <textarea class="textarea mb-2" id="mensaje" placeholder="Escribe tu mensaje"></textarea>
+    <button class="button is-primary" onclick="enviarMensaje()">Enviar</button>
+
+    <p id="respuesta"></p>
+  </div>
+</section>
+
+<!-- FOOTER GRANDE -->
+<footer class="footer has-background-dark has-text-white">
+  <div class="content has-text-centered">
+    <p><strong>El Faro</strong> © 2026</p>
+    <p>Contacto | Redes Sociales | Noticias</p>
+  </div>
+</footer>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
